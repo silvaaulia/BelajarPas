@@ -1,0 +1,819 @@
+﻿<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BelajarPas – Halaman Kuis (Navy)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="668aa8dbdcc0f352===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-purple': '#732EE4',
+        'accent-purple-soft': '#F7EDFF',
+        'accent-cyan': '#0E7490',
+        'accent-cyan-soft': '#ECFEFF',
+        'accent-blue-soft': '#EEF0FF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DCFCE7',
+        'light-primary': '#001536',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#102A52',
+        'light-on-primary-container': '#D7E2FF',
+        'light-secondary': '#0051D5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE1FF',
+        'light-on-secondary-container': '#00174B',
+        'light-tertiary': '#5A00C6',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#EADDFF',
+        'light-on-tertiary-container': '#25005A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1B1B1E',
+        'light-surface': '#FAF9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1B1B1E',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6D0',
+        'dark-primary': '#B0C7F8',
+        'dark-on-primary': '#173058',
+        'dark-primary-container': '#102A52',
+        'dark-on-primary-container': '#D7E2FF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#0053DB',
+        'dark-on-secondary-container': '#EEF0FF',
+        'dark-tertiary': '#D2BBFF',
+        'dark-on-tertiary': '#3F008E',
+        'dark-tertiary-container': '#380080',
+        'dark-on-tertiary-container': '#EADDFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1B1B1E',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6D0',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-primary text-light-on-primary font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-40 bg-light-primary/95 backdrop-blur-md border-b border-white/10 px-4 sm:px-6">
+      <div class="max-w-7xl mx-auto px-2 sm:px-4 py-4 flex items-center justify-between gap-4">
+        <a href="index.html" class="group flex items-center gap-2.5 text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-on-primary rounded-sm">
+          <span class="w-8 h-8 flex items-center justify-center transition-transform duration-state-change group-hover:scale-105 shrink-0">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3.5 5.5L11 8.5V19.5L3.5 16.5V5.5Z" fill="#FFFFFF"></path>
+              <path d="M13 8.5L20.5 5.5V16.5L13 19.5V8.5Z" fill="#DBE1FF"></path>
+              <path d="M13 5L17.5 3.2V6.8L13 8.5V5Z" fill="#FFFFFF" fill-opacity="0.45"></path>
+            </svg>
+          </span>
+          <span class="font-headline text-headline-sm tracking-tight" data-design-text-token="headline-sm">
+            <span class="text-light-on-primary">Belajar</span><span class="text-light-secondary-container">Pas</span>
+          </span>
+        </a>
+
+        
+      </div>
+    </header>
+
+    <!-- Quiz & Identity Main Content -->
+    <main class="flex-1 py-10 md:py-16 px-4 sm:px-6 bg-light-surface-container-lowest text-light-on-surface">
+      <!-- VIEW 1: QUIZ -->
+      <div id="view-quiz" class="max-w-2xl mx-auto flex flex-col gap-6">
+        <div class="flex items-center justify-between gap-4">
+          <a href="index.html" class="inline-flex items-center gap-1.5 font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            <span>Kembali ke Beranda</span>
+          </a>
+          <span id="quiz-progress-label" class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">Pertanyaan 1 dari 8</span>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="w-full h-2.5 bg-light-surface-container rounded-full overflow-hidden border border-light-outline-variant/50" role="progressbar" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1" id="quiz-progress-bar-container">
+          <div id="quiz-progress-fill" class="h-full bg-light-primary rounded-full transition-all duration-surface-enter" style="width: 12.5%;"></div>
+        </div>
+
+        <!-- Question Card -->
+        <div class="bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-2xl p-6 sm:p-8 shadow-sm flex flex-col gap-6">
+          <div class="flex flex-col gap-2.5">
+            <span id="quiz-step-badge" class="inline-flex w-fit items-center px-3 py-1 rounded-full bg-accent-blue-soft text-light-primary font-mono text-label-sm">Pertanyaan 1</span>
+            <h1 id="quiz-question-text" class="font-headline text-headline-md text-light-primary text-balance">Ketika mempelajari materi baru, kamu lebih mudah memahami jika...</h1>
+          </div>
+
+          <div id="quiz-options-list" class="flex flex-col gap-3" role="radiogroup" aria-labelledby="quiz-question-text"><button type="button" role="radio" aria-checked="false" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left bg-light-surface border border-light-outline-variant rounded-xl p-4 hover:border-light-primary hover:bg-accent-blue-soft/40 transition-colors duration-state-change ease-state-change flex items-center gap-4 cursor-pointer"><span class="w-8 h-8 rounded-full bg-light-surface-container text-light-primary font-mono text-mono-md flex items-center justify-center shrink-0">A</span><span class="font-body text-body-md text-light-on-surface flex-1" data-design-text-token="body-md">Melihat gambar, diagram, atau ilustrasi.</span></button><button type="button" role="radio" aria-checked="false" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left bg-light-surface border border-light-outline-variant rounded-xl p-4 hover:border-light-primary hover:bg-accent-blue-soft/40 transition-colors duration-state-change ease-state-change flex items-center gap-4 cursor-pointer"><span class="w-8 h-8 rounded-full bg-light-surface-container text-light-primary font-mono text-mono-md flex items-center justify-center shrink-0">B</span><span class="font-body text-body-md text-light-on-surface flex-1" data-design-text-token="body-md">Mendengarkan penjelasan dari orang lain.</span></button><button type="button" role="radio" aria-checked="false" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left bg-light-surface border border-light-outline-variant rounded-xl p-4 hover:border-light-primary hover:bg-accent-blue-soft/40 transition-colors duration-state-change ease-state-change flex items-center gap-4 cursor-pointer"><span class="w-8 h-8 rounded-full bg-light-surface-container text-light-primary font-mono text-mono-md flex items-center justify-center shrink-0">C</span><span class="font-body text-body-md text-light-on-surface flex-1" data-design-text-token="body-md">Langsung mencoba atau mempraktikkannya.</span></button></div>
+
+          <div id="quiz-error-msg" hidden role="alert" class="flex items-center gap-2 rounded-xl bg-light-error-container text-light-on-error-container px-4 py-3 font-body text-body-md">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">error</span>
+            <span>Pilih salah satu jawaban terlebih dahulu untuk melanjutkan.</span>
+          </div>
+
+          <div class="flex items-center justify-between gap-4 pt-4 border-t border-light-outline-variant">
+            <button type="button" id="btn-prev-question" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" onclick="prevQuestion()" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change disabled:opacity-40 disabled:pointer-events-none cursor-pointer" disabled>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+              <span data-design-text-token="label-lg">Sebelumnya</span>
+            </button>
+
+            <button type="button" id="btn-next-question" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" onclick="nextQuestion()" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+              <span id="btn-next-label" data-design-text-token="label-lg">Selanjutnya</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIEW 2: IDENTITY FORM -->
+      <div id="view-identity" hidden class="max-w-xl mx-auto flex flex-col gap-6">
+        <div class="flex items-center justify-between gap-4">
+          <button type="button" onclick="backToQuiz()" class="inline-flex w-fit items-center gap-1.5 font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors cursor-pointer">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            <span>Kembali ke Kuis</span>
+          </button>
+          <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">
+            Langkah Terakhir
+          </span>
+        </div>
+
+        <div class="bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-2xl p-6 sm:p-8 shadow-sm flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary" data-design-text-token="headline-lg">
+              Satu Langkah Lagi!
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Lengkapi informasi berikut untuk melihat hasil kuis gaya belajarmu.
+            </p>
+          </div>
+
+          <form id="identity-form" onsubmit="submitIdentityForm(event)" novalidate class="flex flex-col gap-5">
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+  <span class="font-body text-label-lg text-light-primary" data-design-text-token="label-lg">Nama Lengkap</span>
+  <input type="text" id="input-fullname" name="fullname" placeholder="Masukkan nama lengkapmu" autocomplete="name" oninput="clearFieldError('fullname')" class="w-full rounded-xl border border-light-outline-variant bg-light-surface-container-lowest px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-secondary-container">
+  <span id="error-fullname" hidden role="alert" class="font-body text-label-sm text-light-error"></span>
+</label>
+
+<label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+  <span class="font-body text-label-lg text-light-primary" data-design-text-token="label-lg">Alamat Email</span>
+  <div class="relative flex items-center">
+    <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">mail</span>
+    <input type="email" id="input-email" name="email" placeholder="nama@email.com" inputmode="email" autocomplete="email" oninput="clearFieldError('email')" class="w-full rounded-xl border border-light-outline-variant bg-light-surface-container-lowest pl-11 pr-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-secondary-container">
+  </div>
+  <span id="error-email" hidden role="alert" class="font-body text-label-sm text-light-error"></span>
+</label>
+
+            <p class="font-body text-label-sm text-light-on-surface-variant bg-light-surface-container-low rounded-xl p-3.5 flex items-start gap-2">
+              <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">lock</span>
+              <span>Data nama dan email hanya digunakan sementara pada sesi aplikasi ini untuk menampilkan hasil belajarmu.</span>
+            </p>
+
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-lg">Kirim Data</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- VIEW 2B: SENT CONFIRMATION -->
+      <div id="view-sent" hidden class="max-w-xl mx-auto">
+        <div class="bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-2xl p-6 sm:p-10 shadow-sm flex flex-col items-center text-center gap-5">
+          <img src="ikon_3d_email_terkirim.png" alt="Ikon 3D Berhasil Dikirim" class="w-24 h-24 object-contain" data-stitch-original-src="9462fa37c83afc9c===../../images/icon_3d_email_sent_nobg.png">
+
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-success-soft text-success font-mono text-label-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+            <span>Terkirim</span>
+          </span>
+
+          <div class="flex flex-col gap-2">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary" data-design-text-token="headline-lg">Berhasil Dikirim!</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Terima kasih, <strong id="sent-fullname" class="text-light-primary font-semibold"></strong>. Data dirimu telah kami terima dan ringkasan hasil kuis siap dikirim ke <span id="sent-email" class="font-mono text-body-md text-light-secondary break-all"></span>.
+            </p>
+          </div>
+
+          <div class="w-full flex flex-col sm:flex-row items-center gap-3 pt-2">
+            <button type="button" onclick="showResultView()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full sm:flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-lg">Lihat Hasil</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIEW 3: RESULT PAGE -->
+      <div id="view-result" hidden class="max-w-2xl mx-auto flex flex-col gap-6">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent-blue-soft text-light-primary font-mono text-label-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">person</span>
+            <span id="result-user-name"></span>
+          </span>
+          <span id="result-user-email" class="font-mono text-label-sm text-light-on-surface-variant break-all"></span>
+        </div>
+
+        <!-- Dominant Style Card -->
+        <div class="bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-2xl p-6 sm:p-8 shadow-sm flex flex-col gap-6">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+  <img
+    id="result-style-icon"
+    src="https://lh3.googleusercontent.com/aida/ALJJyrBRORbmjDBMQhrPVJhV6Dh0Av6nbkAWH3pra9Or8ppLvvLfNL_s6bz_IWZp2uA8_U8HqqG_O08nb48Twn6h8e6D4L_Np9UzsHoJEd9dXdHWMpELu2TZCvcWucI-aPvW8IZq4p6gH1-D5fQIQQQLxz9yX7AkF5tWrU7ntYhy8WdFdPdyMcHeuFAj6MAvmaUKlQ0yBnLi-OvPAIrrci7ZfmeSLMToqTn5pFps7IwMGup_pZ5jGFO9E4Gy"
+    alt="Ikon Gaya Belajar"
+    class="w-20 h-20 rounded-2xl object-cover border border-light-outline-variant shrink-0"
+  >
+
+  <div class="flex flex-col gap-1.5">
+              <span class="inline-flex w-fit items-center gap-1.5 px-3 py-1 rounded-full bg-success-soft text-success font-mono text-label-sm">
+                <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                <span>Hasil Analisis Gaya Belajar</span>
+              </span>
+              <h2 id="result-style-title" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary" data-design-text-token="headline-lg"></h2>
+              <p id="result-style-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md"></p>
+            </div>
+          </div>
+
+          <!-- Score Breakdown -->
+          <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col gap-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-headline text-title-md text-light-primary">Rincian Skor Gaya Belajar</span>
+              <span class="font-mono text-label-sm text-light-on-surface-variant">Total 8 Pertanyaan</span>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between font-body text-label-lg">
+                  <span class="text-light-primary">Visual</span>
+                  <span id="score-v-label" class="font-mono text-label-sm text-light-secondary tabular-nums">0% (0/8)</span>
+                </div>
+                <div class="w-full h-2.5 bg-light-surface-container rounded-full overflow-hidden">
+                  <div id="score-v-bar" class="h-full bg-light-secondary rounded-full transition-all duration-surface-enter" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between font-body text-label-lg">
+                  <span class="text-light-primary">Auditori</span>
+                  <span id="score-a-label" class="font-mono text-label-sm text-accent-purple tabular-nums">0% (0/8)</span>
+                </div>
+                <div class="w-full h-2.5 bg-light-surface-container rounded-full overflow-hidden">
+                  <div id="score-a-bar" class="h-full bg-accent-purple rounded-full transition-all duration-surface-enter" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between font-body text-label-lg">
+                  <span class="text-light-primary">Kinestetik</span>
+                  <span id="score-k-label" class="font-mono text-label-sm text-accent-cyan tabular-nums">0% (0/8)</span>
+                </div>
+                <div class="w-full h-2.5 bg-light-surface-container rounded-full overflow-hidden">
+                  <div id="score-k-bar" class="h-full bg-accent-cyan rounded-full transition-all duration-surface-enter" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Short Tips Section -->
+          <div class="rounded-xl bg-accent-blue-soft/60 border border-light-secondary/25 p-5 flex flex-col gap-3">
+            <div class="flex items-center gap-2 text-light-primary">
+              <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">lightbulb</span>
+              <h3 class="font-headline text-title-md text-light-primary">Tips Singkat Belajar untuk Kamu</h3>
+            </div>
+            <ul id="result-tips-list" class="flex flex-col gap-2.5 font-body text-body-md text-light-on-surface"></ul>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="w-full flex flex-col sm:flex-row items-center gap-3 pt-2 border-t border-light-outline-variant">
+            <button type="button" onclick="retakeQuiz()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full sm:flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">refresh</span>
+              <span data-design-text-token="label-lg">Ulangi Kuis</span>
+            </button>
+            <a href="index.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full sm:flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+              <span data-design-text-token="label-lg">Kembali ke Beranda</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-lowest text-light-on-surface border-t border-light-outline-variant pt-14 pb-8">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col gap-10">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10">
+          <!-- Brand & Description -->
+          <div class="md:col-span-5 flex flex-col gap-3.5">
+            <div class="flex items-center gap-2.5 text-light-primary">
+              <span class="w-7 h-7 flex items-center justify-center shrink-0">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M3.5 5.5L11 8.5V19.5L3.5 16.5V5.5Z" fill="#001536"></path>
+                  <path d="M13 8.5L20.5 5.5V16.5L13 19.5V8.5Z" fill="#0051D5"></path>
+                  <path d="M13 5L17.5 3.2V6.8L13 8.5V5Z" fill="#0051D5" fill-opacity="0.35"></path>
+                </svg>
+              </span>
+              <span class="font-headline text-title-md tracking-tight">
+                <span class="text-light-primary">Belajar</span><span class="text-light-secondary">Pas</span>
+              </span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-sm text-pretty">
+              Platform edukasi sederhana untuk membantu siswa SMA dan mahasiswa mengenali kecenderungan gaya belajar secara cepat dan praktis.
+            </p>
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-mono text-label-sm text-light-on-surface-variant">8 Pertanyaan</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-mono text-label-sm text-light-on-surface-variant">±2 Menit</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-mono text-label-sm text-light-on-surface-variant">Gratis</span>
+            </div>
+          </div>
+
+          <!-- Navigasi -->
+          <div class="md:col-span-2 flex flex-col gap-3">
+            <h3 class="font-headline text-label-lg text-light-primary">Navigasi</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface-variant">
+              <li><a href="index.html" class="hover:text-light-secondary transition-colors">Beranda</a></li>
+              <li><a href="index.html#tentang" class="hover:text-light-secondary transition-colors">Tentang</a></li>
+              <li><a href="index.html#cara-kerja" class="hover:text-light-secondary transition-colors">Cara Kerja</a></li>
+            </ul>
+          </div>
+
+          <!-- Gaya Belajar -->
+          <div class="md:col-span-2 flex flex-col gap-3">
+            <h3 class="font-headline text-label-lg text-light-primary">Gaya Belajar</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface-variant">
+              <li><a href="index.html#tentang" class="hover:text-light-secondary transition-colors">Visual</a></li>
+              <li><a href="index.html#tentang" class="hover:text-light-secondary transition-colors">Auditori</a></li>
+              <li><a href="index.html#tentang" class="hover:text-light-secondary transition-colors">Kinestetik</a></li>
+            </ul>
+          </div>
+
+          <!-- Aksi Cepat -->
+          <div class="md:col-span-3 flex flex-col gap-3">
+            <h3 class="font-headline text-label-lg text-light-primary">Siap Mengenali Dirimu?</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Langsung isi 8 pertanyaan singkat tanpa perlu login atau membuat akun.
+            </p>
+            <div class="pt-1">
+              
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="pt-6 border-t border-light-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <p class="font-body text-label-sm text-light-on-surface-variant">
+            © 2026 BelajarPas. Seluruh hak cipta dilindungi.
+          </p>
+          <p class="font-body text-label-sm text-light-on-surface-variant">
+            Dirancang untuk siswa SMA &amp; mahasiswa Indonesia.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="196b21e3e8d771c7===../../images/icon_3d_visual.jpg|||179a5e12cd61d714===../../images/icon_3d_auditori.jpg|||efdccc3f653ecda7===../../images/icon_3d_kinestetik.jpg">
+    (function () {
+      'use strict';
+      var QUESTIONS = [
+        {
+          question: 'Ketika mempelajari materi baru, kamu lebih mudah memahami jika...',
+          options: [
+            { key: 'A', type: 'V', text: 'Melihat gambar, diagram, atau ilustrasi.' },
+            { key: 'B', type: 'A', text: 'Mendengarkan penjelasan dari orang lain.' },
+            { key: 'C', type: 'K', text: 'Langsung mencoba atau mempraktikkannya.' }
+          ]
+        },
+        {
+          question: 'Ketika mengingat informasi, kamu biasanya...',
+          options: [
+            { key: 'A', type: 'V', text: 'Mengingat bentuk tulisan, warna, atau gambar.' },
+            { key: 'B', type: 'A', text: 'Mengingat suara atau penjelasan yang pernah didengar.' },
+            { key: 'C', type: 'K', text: 'Mengingat pengalaman saat melakukan sesuatu.' }
+          ]
+        },
+        {
+          question: 'Metode belajar yang paling kamu sukai adalah...',
+          options: [
+            { key: 'A', type: 'V', text: 'Membaca buku dengan catatan berwarna dan mind map.' },
+            { key: 'B', type: 'A', text: 'Mendengarkan penjelasan atau berdiskusi.' },
+            { key: 'C', type: 'K', text: 'Melakukan praktik atau simulasi langsung.' }
+          ]
+        },
+        {
+          question: 'Ketika mengikuti pembelajaran di kelas, kamu lebih tertarik pada...',
+          options: [
+            { key: 'A', type: 'V', text: 'Presentasi dengan gambar dan ilustrasi.' },
+            { key: 'B', type: 'A', text: 'Penjelasan guru atau diskusi kelas.' },
+            { key: 'C', type: 'K', text: 'Kegiatan praktik dan demonstrasi.' }
+          ]
+        },
+        {
+          question: 'Ketika menghadapi materi yang sulit, kamu akan...',
+          options: [
+            { key: 'A', type: 'V', text: 'Membuat rangkuman visual atau diagram.' },
+            { key: 'B', type: 'A', text: 'Meminta seseorang menjelaskan materi tersebut.' },
+            { key: 'C', type: 'K', text: 'Mencoba mengerjakan latihan atau praktik langsung.' }
+          ]
+        },
+        {
+          question: 'Ketika menghafal sesuatu, kamu lebih nyaman dengan...',
+          options: [
+            { key: 'A', type: 'V', text: 'Membaca dan melihat tulisan berulang kali.' },
+            { key: 'B', type: 'A', text: 'Mengucapkan atau mendengarkan materi berulang kali.' },
+            { key: 'C', type: 'K', text: 'Menulis ulang atau melakukan gerakan yang berkaitan dengan materi.' }
+          ]
+        },
+        {
+          question: 'Ketika belajar bersama teman, kamu lebih suka...',
+          options: [
+            { key: 'A', type: 'V', text: 'Membuat catatan atau rangkuman bersama.' },
+            { key: 'B', type: 'A', text: 'Berdiskusi dan saling menjelaskan materi.' },
+            { key: 'C', type: 'K', text: 'Mengerjakan proyek atau latihan bersama.' }
+          ]
+        },
+        {
+          question: 'Aktivitas yang paling membuatmu nyaman saat belajar adalah...',
+          options: [
+            { key: 'A', type: 'V', text: 'Melihat video pembelajaran, infografis, atau ilustrasi.' },
+            { key: 'B', type: 'A', text: 'Mendengarkan podcast atau penjelasan materi.' },
+            { key: 'C', type: 'K', text: 'Melakukan eksperimen, simulasi, atau praktik langsung.' }
+          ]
+        }
+      ];
+
+      var currentIndex = 0;
+      var answers = new Array(QUESTIONS.length).fill(null);
+
+      function renderQuestion() {
+        var q = QUESTIONS[currentIndex];
+        var selectedType = answers[currentIndex];
+        var stepNumber = currentIndex + 1;
+
+        document.getElementById('quiz-progress-label').textContent = 'Pertanyaan ' + stepNumber + ' dari ' + QUESTIONS.length;
+        document.getElementById('quiz-step-badge').textContent = 'Pertanyaan ' + stepNumber;
+        document.getElementById('quiz-progress-fill').style.width = ((stepNumber / QUESTIONS.length) * 100) + '%';
+        document.getElementById('quiz-progress-bar-container').setAttribute('aria-valuenow', String(stepNumber));
+        document.getElementById('quiz-question-text').textContent = q.question;
+        document.getElementById('quiz-error-msg').hidden = true;
+
+        var list = document.getElementById('quiz-options-list');
+        list.innerHTML = '';
+
+        q.options.forEach(function (opt) {
+          var isSelected = selectedType === opt.type;
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('role', 'radio');
+          btn.setAttribute('aria-checked', isSelected ? 'true' : 'false');
+          btn.setAttribute('data-component-id', 'card-interactive-2');
+          btn.setAttribute('data-component-type', 'card');
+          btn.setAttribute('data-component-variant', 'interactive');
+          btn.className = isSelected
+            ? 'w-full text-left bg-accent-blue-soft border-2 border-light-primary rounded-xl p-4 transition-colors duration-state-change ease-state-change flex items-center gap-4 cursor-pointer'
+            : 'w-full text-left bg-light-surface border border-light-outline-variant rounded-xl p-4 hover:border-light-primary hover:bg-accent-blue-soft/40 transition-colors duration-state-change ease-state-change flex items-center gap-4 cursor-pointer';
+
+          var badge = document.createElement('span');
+          badge.className = isSelected
+            ? 'w-8 h-8 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-md flex items-center justify-center shrink-0'
+            : 'w-8 h-8 rounded-full bg-light-surface-container text-light-primary font-mono text-mono-md flex items-center justify-center shrink-0';
+          badge.textContent = opt.key;
+
+          var text = document.createElement('span');
+          text.className = 'font-body text-body-md text-light-on-surface flex-1';
+          text.setAttribute('data-design-text-token', 'body-md');
+          text.textContent = opt.text;
+
+          btn.appendChild(badge);
+          btn.appendChild(text);
+
+       btn.addEventListener('click', function () {
+  answers[currentIndex] = opt.type;
+
+  // Perbarui tampilan pilihan tanpa membangun ulang seluruh pertanyaan
+  Array.from(list.children).forEach(function (button) {
+    var isSelected = button === btn;
+    button.setAttribute('aria-checked', isSelected ? 'true' : 'false');
+
+    button.className = isSelected
+      ? 'w-full text-left bg-accent-blue-soft border-2 border-light-primary rounded-xl p-4 transition-colors duration-state-change ease-state-change flex items-center gap-4 cursor-pointer'
+      : 'w-full text-left bg-light-surface border border-light-outline-variant rounded-xl p-4 hover:border-light-primary hover:bg-accent-blue-soft/40 transition-colors duration-state-change ease-state-change flex items-center gap-4 cursor-pointer';
+
+    var badge = button.querySelector('span:first-child');
+
+    badge.className = isSelected
+      ? 'w-8 h-8 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-md flex items-center justify-center shrink-0'
+      : 'w-8 h-8 rounded-full bg-light-surface-container text-light-primary font-mono text-mono-md flex items-center justify-center shrink-0';
+  });
+});
+
+          list.appendChild(btn);
+        });
+
+        document.getElementById('btn-prev-question').disabled = currentIndex === 0;
+        document.getElementById('btn-next-label').textContent = currentIndex === QUESTIONS.length - 1 ? 'Lanjut Isi Data' : 'Selanjutnya';
+      }
+
+      window.prevQuestion = function () {
+        if (currentIndex > 0) {
+          currentIndex -= 1;
+          renderQuestion();
+        }
+      };
+
+      function showStep(step) {
+        var quizView = document.getElementById('view-quiz');
+        var identityView = document.getElementById('view-identity');
+        var sentView = document.getElementById('view-sent');
+        var resultView = document.getElementById('view-result');
+        quizView.hidden = step !== 'quiz';
+        identityView.hidden = step !== 'identity';
+        if (sentView) sentView.hidden = step !== 'sent';
+        if (resultView) resultView.hidden = step !== 'result';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      window.showResultView = function () {
+        showStep('result');
+      };
+
+      window.nextQuestion = function () {
+        if (!answers[currentIndex]) {
+          document.getElementById('quiz-error-msg').hidden = false;
+          return;
+        }
+        if (currentIndex < QUESTIONS.length - 1) {
+          currentIndex += 1;
+          renderQuestion();
+        } else {
+          showStep('identity');
+        }
+      };
+
+      window.backToQuiz = function () {
+        showStep('quiz');
+        renderQuestion();
+      };
+
+      window.retakeQuiz = function () {
+        currentIndex = 0;
+        answers = new Array(QUESTIONS.length).fill(null);
+        var form = document.getElementById('identity-form');
+        if (form) form.reset();
+        clearFieldError('fullname');
+        clearFieldError('email');
+        showStep('quiz');
+        renderQuestion();
+      };
+
+      window.clearFieldError = function (field) {
+        var errorEl = document.getElementById('error-' + field);
+        var inputEl = document.getElementById('input-' + field);
+        if (errorEl) {
+          errorEl.hidden = true;
+          errorEl.textContent = '';
+        }
+        if (inputEl) {
+          inputEl.removeAttribute('aria-invalid');
+          inputEl.classList.remove('border-light-error');
+        }
+      };
+
+      function setFieldError(field, message) {
+        var errorEl = document.getElementById('error-' + field);
+        var inputEl = document.getElementById('input-' + field);
+        if (errorEl) {
+          errorEl.textContent = message;
+          errorEl.hidden = false;
+        }
+        if (inputEl) {
+          inputEl.setAttribute('aria-invalid', 'true');
+          inputEl.classList.add('border-light-error');
+        }
+      }
+
+      var STYLE_INFO = {
+        V: {
+          name: 'Visual',
+          icon: 'https://lh3.googleusercontent.com/aida/ALJJyrBRORbmjDBMQhrPVJhV6Dh0Av6nbkAWH3pra9Or8ppLvvLfNL_s6bz_IWZp2uA8_U8HqqG_O08nb48Twn6h8e6D4L_Np9UzsHoJEd9dXdHWMpELu2TZCvcWucI-aPvW8IZq4p6gH1-D5fQIQQQLxz9yX7AkF5tWrU7ntYhy8WdFdPdyMcHeuFAj6MAvmaUKlQ0yBnLi-OvPAIrrci7ZfmeSLMToqTn5pFps7IwMGup_pZ5jGFO9E4Gy',
+          desc: 'Kamu paling mudah memahami materi melalui gambar, diagram, warna, dan catatan terstruktur.',
+          tips: [
+            'Gunakan mind map atau diagram alur untuk merangkum bab yang padat.',
+            'Tandai poin penting dengan 2–3 warna stabilo agar cepat diingat.',
+            'Manfaatkan video pembelajaran atau infografis saat mempelajari topik baru.'
+          ]
+        },
+        A: {
+          name: 'Auditori',
+          icon: 'https://lh3.googleusercontent.com/aida/ALJJyrDb4fZKYHnRhc1WxEdBS_aefuKEZ3wtyy2m-lu5r8YtEJkYs3Dzh4I17EbNI2XUT63UhQDdoXl3JFRHGwCCZl09RwWmaRKIKMsd26oWbZ6qPCWuMZk2xe4PPMjzuVd0ikU_-cWCGPL2pJ_mevaU54sqIJgLkCL_QweguPiSEw2xLC7f8y0fzm7A5cfop4gknyO_LMLPL9S0mZSyq6RnfEHkyqy8TYaoabE_3787qN_ylOPp9mbiokGAgA',
+          desc: 'Kamu lebih cepat menangkap informasi melalui penjelasan lisan, diskusi, dan mendengarkan materi.',
+          tips: [
+            'Baca catatan penting dengan suara pelan atau jelaskan ulang materi seolah mengajari teman.',
+            'Ikuti diskusi kelompok atau tanya jawab setelah kelas selesai.',
+            'Dengarkan rekaman penjelasan atau podcast edukasi saat mengulang materi.'
+          ]
+        },
+        K: {
+          name: 'Kinestetik',
+          icon: 'https://lh3.googleusercontent.com/aida/ALJJyrA5_bF2j4UQekrkuGB8lvB7s8hEtGfdjwTxg0c8u8v9AJEjd-zaQ5uKPA6agq3BgbcgtwdvA-FMNRULWqyujUnb3Kw3DMRdqFoONI_nbr6kVHhxiBamE2pNfJPB_ET1BK571IshPDm5l0E1IvAmxAN98Q7dtJS-wyQytVRFjWgzmb0u_2g5p6F00ykJXt-Bx0uA5iTleohPa1RtUhReYZOB77C2b0YaDoD3QvbvXsMaxEXQ4VQ2pfzIxw60Rw',
+          desc: 'Kamu belajar paling efektif dengan mencoba langsung, praktik, simulasi, dan aktivitas fisik.',
+          tips: [
+            'Langsung kerjakan latihan soal, eksperimen, atau simulasi setelah membaca teori singkat.',
+            'Belajar dengan sesi fokus pendek (25 menit) diselingi jeda bergerak sebentar.',
+            'Tulis ulang ringkasan dengan tangan atau buat kartu flashcard fisik.'
+          ]
+        }
+      };
+
+      window.submitIdentityForm = function (event) {
+        event.preventDefault();
+        var fullname = document.getElementById('input-fullname').value.trim();
+        var email = document.getElementById('input-email').value.trim();
+        var isValid = true;
+
+        clearFieldError('fullname');
+        clearFieldError('email');
+
+        if (!fullname) {
+          setFieldError('fullname', 'Nama lengkap wajib diisi.');
+          isValid = false;
+        } else if (fullname.length < 2) {
+          setFieldError('fullname', 'Nama lengkap minimal terdiri dari 2 karakter.');
+          isValid = false;
+        }
+
+        var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+        if (!email) {
+          setFieldError('email', 'Alamat email wajib diisi.');
+          isValid = false;
+        } else if (!emailRegex.test(email)) {
+          setFieldError('email', 'Format alamat email tidak valid. Contoh: nama@email.com');
+          isValid = false;
+        }
+
+        if (isValid) {
+          var counts = { V: 0, A: 0, K: 0 };
+          answers.forEach(function (type) {
+            if (type && counts.hasOwnProperty(type)) {
+              counts[type] += 1;
+            }
+          });
+
+          var total = QUESTIONS.length;
+          var pctV = Math.round((counts.V / total) * 100);
+          var pctA = Math.round((counts.A / total) * 100);
+          var pctK = Math.round((counts.K / total) * 100);
+
+          document.getElementById('score-v-label').textContent = pctV + '% (' + counts.V + '/' + total + ')';
+          document.getElementById('score-v-bar').style.width = pctV + '%';
+          document.getElementById('score-a-label').textContent = pctA + '% (' + counts.A + '/' + total + ')';
+          document.getElementById('score-a-bar').style.width = pctA + '%';
+          document.getElementById('score-k-label').textContent = pctK + '% (' + counts.K + '/' + total + ')';
+          document.getElementById('score-k-bar').style.width = pctK + '%';
+
+          var maxCount = Math.max(counts.V, counts.A, counts.K);
+          var topTypes = ['V', 'A', 'K'].filter(function (t) {
+            return counts[t] === maxCount;
+          });
+
+          var styleNames = topTypes.map(function (t) { return STYLE_INFO[t].name; });
+          var styleTitle = styleNames.length > 1
+            ? 'Kombinasi ' + styleNames.join(' & ')
+            : 'Gaya Belajar ' + styleNames[0];
+          var styleDesc = styleNames.length > 1
+            ? 'Kamu memiliki kecenderungan seimbang antara gaya belajar ' + styleNames.join(' dan ') + '. Gabungkan metode visual, lisan, atau praktik sesuai kebutuhan materimu.'
+            : STYLE_INFO[topTypes[0]].desc;
+
+          var tips = [];
+          topTypes.forEach(function (t) {
+            tips = tips.concat(STYLE_INFO[t].tips.slice(0, topTypes.length > 1 ? 2 : 3));
+          });
+
+          var tipsList = document.getElementById('result-tips-list');
+          tipsList.innerHTML = '';
+          tips.forEach(function (tipText) {
+            var li = document.createElement('li');
+            li.className = 'flex items-start gap-2.5';
+            var icon = document.createElement('span');
+            icon.className = 'material-symbols-outlined text-[18px] text-light-secondary shrink-0 mt-0.5';
+            icon.setAttribute('aria-hidden', 'true');
+            icon.textContent = 'check_circle';
+            var span = document.createElement('span');
+            span.textContent = tipText;
+            li.appendChild(icon);
+            li.appendChild(span);
+            tipsList.appendChild(li);
+          });
+
+          document.getElementById('sent-fullname').textContent = fullname;
+          document.getElementById('sent-email').textContent = email;
+          document.getElementById('result-user-name').textContent = fullname;
+          document.getElementById('result-user-email').textContent = email;
+          document.getElementById('result-style-icon').src = STYLE_INFO[topTypes[0]].icon;
+          document.getElementById('result-style-title').textContent = styleTitle;
+          document.getElementById('result-style-desc').textContent = styleDesc;
+          showStep('sent');
+        }
+      };
+
+      renderQuestion();
+    })();
+  </script>
+
+
+</body></html>
