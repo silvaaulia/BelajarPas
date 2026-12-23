@@ -1,0 +1,80 @@
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+#main-navbar nav a[aria-current="location"]:not([href="#beranda"]) {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+#view-landing a[href="#cara-kerja"]:active { transform: scale(0.98); }
+
+.faq-item > summary {
+  position: relative;
+  display: block;
+  padding-inline-end: 3rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item > summary::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: 1.25rem;
+  top: 50%;
+  width: 0.5rem;
+  height: 0.5rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-65%) rotate(45deg);
+}
+
+.faq-item[open] > summary::after {
+  transform: translateY(-30%) rotate(225deg);
+}
+
+.faq-item > p {
+  max-width: 65ch;
+}
+
+.faq-item > summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+  border-radius: 0.75rem;
+}
+
+@keyframes viewFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-view-enter {
+  animation: viewFadeIn 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-view-enter {
+    animation: none;
+  }
+}
+
+@media print {
+  header#main-navbar,
+  footer#main-footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+  }
+  #view-result {
+    display: block !important;
+    padding: 0 !important;
+  }
+}
