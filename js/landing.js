@@ -70,3 +70,63 @@
   window.addEventListener('load', scheduleUpdate);
   scheduleUpdate();
 })();
+(() => {
+  const navbar = document.getElementById('main-navbar');
+
+  if (!navbar) return;
+
+  // Navbar scroll effect
+  function updateNavbar() {
+    navbar.classList.toggle('is-scrolled', window.scrollY > 30);
+  }
+
+  window.addEventListener('scroll', updateNavbar, { passive: true });
+  updateNavbar();
+
+  // Scroll progress
+  const progress = document.createElement('div');
+  progress.id = 'bp-scroll-progress';
+  progress.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(progress);
+
+  function updateProgress() {
+    const maxScroll =
+      document.documentElement.scrollHeight - window.innerHeight;
+
+    const percentage = maxScroll > 0
+      ? (window.scrollY / maxScroll) * 100
+      : 0;
+
+    progress.style.width = percentage + '%';
+  }
+
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Section reveal animation
+  const revealElements = document.querySelectorAll(
+    '#view-landing section h2, #view-landing .bp-learning-card'
+  );
+
+  if ('IntersectionObserver' in window &&
+      !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.12,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    revealElements.forEach(element => {
+      element.classList.add('bp-reveal');
+      observer.observe(element);
+    });
+  }
+})();
