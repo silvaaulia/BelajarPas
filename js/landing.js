@@ -99,3 +99,37 @@
 
   elements.forEach(element => observer.observe(element));
 })();
+
+(() => {
+  const elements = document.querySelectorAll(
+    '#view-landing section h2, ' +
+    '#view-landing section h3, ' +
+    '#view-landing section > div, ' +
+    '#view-landing section article, ' +
+    '#view-landing .bp-learning-card, ' +
+    '#view-landing .bp-reveal'
+  );
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    return;
+  }
+
+  const uniqueElements = [...new Set(elements)];
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.08,
+    rootMargin: '0px 0px -35px 0px'
+  });
+
+  uniqueElements.forEach(element => {
+    element.classList.add('bp-reveal');
+    observer.observe(element);
+  });
+})();
