@@ -70,14 +70,18 @@
   window.addEventListener('load', scheduleUpdate);
   scheduleUpdate();
 })();
+
 (() => {
   const elements = document.querySelectorAll(
-    '#view-landing section h2, ' +
-    '#view-landing section > div, ' +
-    '#view-landing .bp-learning-card'
+    '#view-landing .bp-reveal'
   );
 
+  if (!elements.length) return;
+
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    elements.forEach(element => {
+      element.classList.add('is-visible');
+    });
     return;
   }
 
@@ -89,11 +93,9 @@
       }
     });
   }, {
-    threshold: 0.12
+    threshold: 0.08,
+    rootMargin: '0px 0px -30px 0px'
   });
 
-  elements.forEach(element => {
-    element.classList.add('bp-reveal');
-    observer.observe(element);
-  });
+  elements.forEach(element => observer.observe(element));
 })();

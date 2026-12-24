@@ -196,21 +196,28 @@
     padding: 20px;
   }
 }
-/* SCROLL REVEAL */
+/* =================================
+   PREMIUM SCROLL REVEAL - BELAJARPAS
+================================= */
+
 .bp-reveal {
   opacity: 0;
-  transform: translateY(25px);
+  transform: translateY(35px) scale(0.97);
+  filter: blur(4px);
   transition:
-    opacity 0.7s ease,
-    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 0.8s ease,
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.8s ease;
+  will-change: opacity, transform, filter;
 }
 
 .bp-reveal.is-visible {
   opacity: 1;
-  transform: translateY(0);
+  transform: translateY(0) scale(1);
+  filter: blur(0);
 }
 
-/* Stagger animation */
+/* Animasi bertahap */
 .bp-reveal-delay-1 {
   transition-delay: 0.12s;
 }
@@ -223,31 +230,28 @@
   transition-delay: 0.36s;
 }
 
+/* Efek khusus mobile */
+@media (max-width: 767px) {
+  .bp-reveal {
+    transform: translateY(24px) scale(0.98);
+    filter: blur(2px);
+    transition:
+      opacity 0.65s ease,
+      transform 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+      filter 0.65s ease;
+  }
+
+  .bp-reveal-delay-1 { transition-delay: 0.08s; }
+  .bp-reveal-delay-2 { transition-delay: 0.14s; }
+  .bp-reveal-delay-3 { transition-delay: 0.20s; }
+}
+
+/* Aksesibilitas */
 @media (prefers-reduced-motion: reduce) {
   .bp-reveal {
     opacity: 1;
     transform: none;
+    filter: none;
     transition: none;
-  }
-}
-/* MOBILE SCROLL REVEAL */
-@media (max-width: 767px) {
-  .bp-reveal {
-    transform: translateY(16px);
-    transition:
-      opacity 0.55s ease,
-      transform 0.55s ease;
-  }
-
-  .bp-reveal-delay-1 {
-    transition-delay: 0.08s;
-  }
-
-  .bp-reveal-delay-2 {
-    transition-delay: 0.16s;
-  }
-
-  .bp-reveal-delay-3 {
-    transition-delay: 0.24s;
   }
 }
